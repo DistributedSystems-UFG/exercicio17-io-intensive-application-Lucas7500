@@ -1,0 +1,1 @@
+This is some text data for testing the IO intensive application. It will be read continuously.
